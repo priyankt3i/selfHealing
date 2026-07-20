@@ -1,4 +1,4 @@
-# Enterprise-Grade Selenium Self-Healing Engine
+# Light Weight Enterprise-Grade Selenium Self-Healing Engine
 
 An asynchronous, thread-safe, and highly optimized Selenium WebDriver decorator that dynamically heals broken element locators at runtime. It profiles element metadata during successful runs and uses a weighted similarity engine (incorporating **Levenshtein Distance** and **Jaccard Similarity**) to locate shifted or drifted elements when lookup failures occur.
 
